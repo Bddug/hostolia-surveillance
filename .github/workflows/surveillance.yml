@@ -31,7 +31,7 @@ jobs:
         env:
           ADRESSES: ${{ inputs.adresses }}
         run: |
-          URLS="${ADRESSES:-https://dwellingverify.com/ https://dwellingverify.com/api/ https://myrentalfigures.com/ https://myrentalfigures.com/api/demo}"
+          URLS="${ADRESSES:-https://hostolia.app/ https://hostolia.app/api/ https://dwellingverify.com/api/ https://myrentalfigures.com/ https://myrentalfigures.com/api/demo}"   # 29/11 : hostolia.app = adresse principale (dwellingverify.com redirige les navigateurs, son API reste servie)
           ECHEC=0
           echo "| Adresse | Resultat |" >> "$GITHUB_STEP_SUMMARY"
           echo "|---|---|" >> "$GITHUB_STEP_SUMMARY"
